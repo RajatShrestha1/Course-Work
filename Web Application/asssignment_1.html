@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Rajat Shrestha</title>
+</head>
+<body id= "top">
+    <header>
+        <h1>RAJAT SHRESTHA</h1>
+        <p>A Computer Engineering student that aims for the stars</p>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#interests">Interests</a> |  
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id = "about">
+            <h2>About Me</h2>
+            <img src="images/Portrait_Placeholder.png" width="200">
+            <p>Hello! My name is Rajat Shrestha, and I am a Computer Engineering student with a passion for technology and innovation. I enjoy exploring new programming languages, developing software applications, and staying up-to-date with the latest advancements in the tech industry. I enjoy playing football in my free time</p>
+            <p1> Visit <a href="https://www.linkedin.com/in/RajatShrestha" target="_blank">LinkedIn</a> to connect with me </p1>
+        </section>
+        <section id = "education">
+                <h2>Education</h2>
+                <table border = "1">
+                    <tr>
+                        <thead>
+                            <th>LEVEL</th>
+                            <th>INSTITUTION</th>
+                            <th>YEAR</th>
+                        </thead>
+                    </tr>
+                    <tr>
+                        <td>Bachelor's Degree</td>
+                        <td>Tribhuvan University</td>
+                        <td>2022 - Present</td>
+                    </tr>       
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>Global School of Science</td>
+                        <td>2020 - 2022</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Global School of S</td>
+                        <td>2018 - 2020</td>
+                </table>
+        </section>
+        <section id = "interests">
+            <h2>Interests and Goals</h2>
+            <h3> My hobbies</h3>
+            <ul>
+                <li>Programming</li>
+                <li>Football</li>
+                <li>Reading Tech Blogs</li>
+                <li>Constructive thinking</li>
+            </ul>
+            <h3> My Goals this semester</h3>
+            <ol>
+                <li>To learn more about web development and improve my skills in HTML, CSS, and JavaScript.</li>
+                <li>To complete all assignments and projects on time and to the best of my ability.</li>
+                <li>To participate in coding competitions and hackathons to challenge myself and learn from others.</li>
+                <li>To network with professionals in the tech industry and gain insights into potential career paths.</li>
+            </ol>
+        </section>
+        <section id = "contact">
+            <h2>Contact Me</h2>
+            <p>If you would like to get in touch with me, please feel free to reach out via email or connect with me on LinkedIn.</p>
+            <form method="post" action ="#>
+                <p>
+                    <label for ="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="email" required>Email:</label>
+                    <input type = "email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="tel" required>Phone Number:</label>
+                    <input type="tel" id="tel" name="tel" required maxlength="10">
+                </p>
+                <fieldset>
+                    <legend>gender</legend>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for = "male">Male</label>
+                    <input type = "radio" id = "female" name="gender" value="female" required>
+                    <label for = "female">Female</label>    
+                    <input type = "radio" id = "other" name="gender" value="other" required>
+                    <label for = "other">Other</label>
+                </fieldset>
+                <p>
+                    <label for ="program" required>Program:</label>
+                    <select id="program" name="program" required>
+                        <option value="">Select a program</option>
+                        <option value="BCT">BCT </option>
+                        <option value=" BEI">BEI </option>
+                        <option value="BCE ">BCE </option>
+                    </select>
+                </p>
+                <p>
+                    <fieldset>
+                        <legend>Interests</legend>
+                        <input type ="checkbox" id="Web Development" name="interests" value="Web Development">
+                        <label for="Web Development">Web Development</label>
+                        <input type="checkbox" id="Data Science" name="interests" value="Data Science">
+                        <label for="Data Science">Data Science</label>
+                        <input type="checkbox" id="Cybersecurity" name="interests" value="Cybersecurity">
+                        <label for="Cybersecurity">Cybersecurity</label>
+                        <input type="checkbox" id="Artificial Intelligence" name="interests" value="Artificial Intelligence">
+                        <label for="Artificial Intelligence">Artificial Intelligence</label>
+                    </fieldset>
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="50" required></textarea>
+                </p>
+                <p>
+                    <button type="submit">SEND</button>
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Rajat Shrestha | <a href ="#top">Back to Top</a></p>
+    </footer>
+</body>
+</html>
