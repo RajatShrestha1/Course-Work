@@ -1,0 +1,145 @@
+/* setup: border-box on every element */
+* {
+    box-sizing: border-box;
+}
+
+
+/* font and colours */
+
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif; /* sans-serif is the backup */
+    line-height: 1.6;
+    background-color: #fdf6e9;
+    color: #3b2f2a;
+}
+
+h1, h2, h3 {
+    color: #d2623a;
+}
+
+/* h1 bigger than h2 */
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+}
+
+
+/* header and navigation */
+
+.site-header {
+    background-color: #f6b896;
+    text-align: center;
+    padding: 34px 16px 22px;
+}
+
+/* peach title on a peach banner is unreadable, so dark brown here */
+.site-header h1 {
+    color: #3b2f2a;
+}
+
+/* using flex so the links sit in a row */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.main-nav a {
+    color: #3b2f2a;
+    text-decoration: none;
+    padding: 8px 18px;
+}
+
+.main-nav a:hover {
+    background-color: #d2623a;
+    color: #fff;
+}
+
+
+/* box model */
+
+.page {
+    max-width: 900px;
+    margin: 28px auto;
+}
+
+.card {
+    background-color: #fffdf8;
+    border: 1px solid #ecd9c2;
+    border-radius: 18px;
+    padding: 26px;
+    margin-bottom: 26px;
+}
+
+.card:hover {
+    border-color: #e9a07f;
+    box-shadow: 0 6px 18px rgba(210, 98, 58, 0.18);
+}
+
+.portrait {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+
+/* flexbox: hobbies and goals */
+
+.interests-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.interests-box {
+    flex: 1 1 260px;
+}
+
+
+/* table */
+
+.edu-table {
+    border-collapse: collapse;
+}
+
+.edu-table th,
+.edu-table td {
+    border: 1px solid #e2cdb5;
+    padding: 11px 13px;
+}
+
+.edu-table thead th {
+    background-color: #d2623a;
+    color: #fff;
+}
+
+
+/* form */
+
+/* a class instead of "input", so the radios and checkboxes don't stretch */
+.field {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d6bfa5;
+    border-radius: 12px;
+}
+
+.field:focus {
+    border-color: #d2623a;
+    background-color: #fff7ee;
+}
+
+.send-btn {
+    background-color: #c95a30;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 11px 32px;
+}
+
+.send-btn:hover {
+    background-color: #9e431f;
+}
